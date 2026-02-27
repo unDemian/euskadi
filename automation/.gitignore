@@ -1,0 +1,14 @@
+node_modules
+bun.lock
+.DS_Store
+*.log
+coverage
+dist
+apps/desktop/dist
+apps/desktop/.vite
+apps/desktop/.turbo
+apps/desktop/.cache
+apps/desktop/.data
+apps/desktop/release
+apps/desktop/out
+apps/desktop/test-results

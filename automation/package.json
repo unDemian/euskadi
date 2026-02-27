@@ -1,0 +1,17 @@
+{
+  "name": "aiskadi-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "npm@10.9.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace apps/desktop run dev",
+    "build": "npm --workspace apps/desktop run build",
+    "typecheck": "npm --workspace apps/desktop run typecheck",
+    "test": "npm --workspace apps/desktop run test",
+    "lint": "npm --workspace apps/desktop run lint",
+    "format": "npm --workspace apps/desktop run format"
+  }
+}

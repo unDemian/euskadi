@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" xmlns:bx="https://boxy-svg.com" width="500px" height="500px">
+  <defs>
+    <linearGradient id="gradA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#003366"/>
+      <stop offset="1" stop-color="#00509E"/>
+    </linearGradient>
+    <bx:export>
+      <bx:file format="png"/>
+      <bx:file format="svg"/>
+    </bx:export>
+  </defs>
+  <path d="M 94.999 470 L 195.001 250 L 275.001 470" fill="none" stroke="url(#gradA)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" style="stroke-width: 56;"/>
+  <path d="M 325.001 250 L 405.001 470" fill="none" stroke="url(#gradA)" stroke-width="56" stroke-linecap="round" linejoin="round" style="stroke-width: 56;"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/Users/demian/Library/Mobile Documents/com~apple~CloudDocs/_/euskadi/automation/apps/desktop\" && npx electron-builder install-app-deps 2>&1)",
+      "Bash(sort:*)",
+      "Bash(npx asar:*)",
+      "Bash(grep:*)",
+      "Bash(cat:*)",
+      "Bash(grep libsql:*)",
+      "Bash(find:*)",
+      "Bash(cd \"/Users/demian/Library/Mobile Documents/com~apple~CloudDocs/_/euskadi/automation\" && node node_modules/electron/install.js 2>&1)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(cd:*)"
+    ]
+  }
+}

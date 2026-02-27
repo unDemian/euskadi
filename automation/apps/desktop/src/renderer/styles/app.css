@@ -1,0 +1,261 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Microsoft Office 2024 / Fluent 2 Design System
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+
+:root {
+  color-scheme: light;
+
+  /* ─── Brand (Office / Windows accent) ───────────────── */
+  --brand:              #185ABD;
+  --brand-hover:        #1A63CB;
+  --brand-pressed:      #124A99;
+  --brand-light:        #2C78DC;
+  --brand-tint:         rgba(24, 90, 189, 0.11);
+  --brand-tint-2:       rgba(24, 90, 189, 0.20);
+
+  /* ─── Neutral surfaces ──────────────────────────────── */
+  --bg:                 #F2F3F5;
+  --bg-elevated:        #FAFBFC;
+  --surface:            #FFFFFF;
+  --surface-alt:        #F7F8FA;
+  --surface-hover:      rgba(0, 0, 0, 0.042);
+  --surface-pressed:    rgba(0, 0, 0, 0.066);
+
+  /* ─── Borders ───────────────────────────────────────── */
+  --border-subtle:      rgba(0, 0, 0, 0.08);
+  --border-strong:      rgba(0, 0, 0, 0.22);
+  --border-input:       rgba(0, 0, 0, 0.34);
+
+  /* ─── Text ──────────────────────────────────────────── */
+  --text:               #1f1f1f;
+  --text-2:             #585858;
+  --text-muted:         #8b8b8b;
+
+  /* ─── Status colors ─────────────────────────────────── */
+  --success:            #107C10;
+  --success-bg:         #DFF6DD;
+  --success-dim:        rgba(16, 124, 16, 0.10);
+  --warning:            #C19C00;
+  --warning-bg:         #FFF4CE;
+  --warning-dim:        rgba(193, 156, 0, 0.12);
+  --danger:             #C42B1C;
+  --danger-bg:          #FDE7E9;
+  --danger-dim:         rgba(196, 43, 28, 0.09);
+  --info-bg:            #EFF6FC;
+
+  /* ─── Typography ─────────────────────────────────────── */
+  --font-sans:          'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display:       'Segoe UI Variable Display', 'Segoe UI Semibold', var(--font-sans);
+  --font-mono:          'Cascadia Code', 'Cascadia Mono', 'Consolas', monospace;
+
+  /* ─── Elevation ─────────────────────────────────────── */
+  --shadow-1:           0 1px 2px rgba(0,0,0,0.05);
+  --shadow-2:           0 2px 5px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-4:           0 4px 10px rgba(0,0,0,0.10), 0 2px 5px rgba(0,0,0,0.05);
+  --shadow-8:           0 10px 22px rgba(0,0,0,0.14), 0 4px 8px rgba(0,0,0,0.06);
+
+  /* ─── shadcn CSS variables — Office 2024 palette ─────── */
+  --background:               oklch(0.9613 0 0);
+  --foreground:               oklch(0.1611 0 0);
+  --card:                     oklch(1 0 0);
+  --card-foreground:          oklch(0.1611 0 0);
+  --popover:                  oklch(1 0 0);
+  --popover-foreground:       oklch(0.1611 0 0);
+  --primary:                  oklch(0.4480 0.1543 250.3);
+  --primary-foreground:       oklch(1 0 0);
+  --secondary:                oklch(0.9522 0 0);
+  --secondary-foreground:     oklch(0.1611 0 0);
+  --muted:                    oklch(0.9613 0 0);
+  --muted-foreground:         oklch(0.4290 0 0);
+  --accent:                   oklch(0.9575 0.0124 250.3);
+  --accent-foreground:        oklch(0.4480 0.1543 250.3);
+  --destructive:              oklch(0.4777 0.1753 24.31);
+  --destructive-foreground:   oklch(1 0 0);
+  --border:                   oklch(0.9150 0 0);
+  --input:                    oklch(0.8790 0 0);
+  --ring:                     oklch(0.4480 0.1543 250.3);
+  --radius:                   0.25rem;
+  --chart-1:                  oklch(0.4480 0.1543 250.3);
+  --chart-2:                  oklch(0.4933 0.1543 152.7);
+  --chart-3:                  oklch(0.6555 0.1543 85.7);
+  --chart-4:                  oklch(0.5499 0.1543 34.3);
+  --chart-5:                  oklch(0.4777 0.1753 24.31);
+  --sidebar:                  oklch(1 0 0);
+  --sidebar-foreground:       oklch(0.1611 0 0);
+  --sidebar-primary:          oklch(0.4480 0.1543 250.3);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent:           oklch(0.9575 0.0124 250.3);
+  --sidebar-accent-foreground: oklch(0.4480 0.1543 250.3);
+  --sidebar-border:           oklch(0.9150 0 0);
+  --sidebar-ring:             oklch(0.4480 0.1543 250.3);
+
+  /* ─── Word Office chrome ───────────────────────────── */
+  --word-navy:        #1A4C88;
+  --word-navy-dark:   #10396A;
+  --word-navy-light:  #2264B8;
+  --word-tab-active:  #8EC8FF;
+  --word-ribbon-top:  #FAFBFD;
+  --word-ribbon-bottom: #EEF2F8;
+  --word-ribbon-edge: rgba(0, 0, 0, 0.11);
+  --word-pane:        #FBFBFC;
+  --word-status:      #1A4C88;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Base
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+  background: radial-gradient(1200px 520px at 35% -180px, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0)) var(--bg);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell {
+  background:
+    radial-gradient(900px 420px at 18% -180px, rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0)),
+    var(--bg);
+}
+
+.chrome-tab {
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 13px;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 12px;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.chrome-tab:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.96);
+}
+
+.chrome-tab-active {
+  background: rgba(255, 255, 255, 0.13);
+  color: white;
+  font-weight: 600;
+  box-shadow: inset 0 -2px 0 0 var(--word-tab-active);
+}
+
+.chrome-tab-file {
+  color: white;
+  font-weight: 600;
+}
+
+.chrome-tab-file:hover {
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.word-ribbon {
+  background: linear-gradient(180deg, var(--word-ribbon-top) 0%, var(--word-ribbon-bottom) 100%);
+}
+
+.word-ribbon-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  min-width: 142px;
+  padding: 0 10px;
+  border-right: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.word-ribbon-group:last-child {
+  border-right: none;
+}
+
+.word-ribbon-group-label {
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+}
+
+.word-ribbon-command {
+  height: 40px;
+  min-width: 74px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-2);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 100ms ease, background-color 100ms ease, color 100ms ease;
+}
+
+.word-ribbon-command:hover {
+  border-color: var(--border-subtle);
+  background: rgba(255, 255, 255, 0.75);
+  color: var(--text);
+}
+
+.word-ribbon-command-active {
+  border-color: rgba(24, 90, 189, 0.26);
+  background: var(--brand-tint);
+  color: var(--brand);
+}
+
+.office-pane {
+  background: linear-gradient(180deg, var(--word-pane) 0%, #ffffff 100%);
+}
+
+.office-statusbar {
+  background: linear-gradient(180deg, #1f5799 0%, var(--word-status) 100%);
+}
+
+/* ─── Scrollbars — thin Office style ─────────────────── */
+::-webkit-scrollbar         { width: 6px; height: 6px; }
+::-webkit-scrollbar-track   { background: transparent; }
+::-webkit-scrollbar-thumb   { background: rgba(0, 0, 0, 0.16); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0, 0, 0, 0.28); }
+
+/* ─── Page body child fade-in ─────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.page-body > * {
+  animation: fadeIn 0.18s ease-out;
+}

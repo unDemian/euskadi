@@ -1,0 +1,54 @@
+appId: com.euskadi.automation
+productName: Aiskadi
+artifactName: Aiskadi Installer.${ext}
+executableName: Aiskadi
+files:
+  - dist/main/**
+  - dist/preload/**
+  - dist/renderer/**
+  - package.json
+  - resources/**
+  - "!**/*.map"
+  - "!**/{test,tests,__tests__,example,examples}/**"
+  - "!node_modules/xlsx/dist/**"
+  - "!node_modules/xlsx/*.png"
+  - "!node_modules/pdf-parse/lib/pdf.js/v1.9.426/**"
+  - "!node_modules/pdf-parse/lib/pdf.js/v1.10.88/**"
+  - "!node_modules/pdf-parse/lib/pdf.js/v2.0.550/**"
+electronLanguages:
+  - en-US
+extraResources:
+  - from: scripts/powershell
+    to: powershell
+    filter:
+      - "*.ps1"
+asar: true
+asarUnpack:
+  - "**/*.node"
+directories:
+  output: release
+  buildResources: build
+extraMetadata:
+  main: dist/main/index.cjs
+npmRebuild: true
+nodeGypRebuild: false
+win:
+  icon: build/icon.ico
+  signAndEditExecutable: true
+  target:
+    - nsis
+mac:
+  icon: build/icon.icns
+linux:
+  icon: build/icon.png
+nsis:
+  oneClick: false
+  perMachine: true
+  allowToChangeInstallationDirectory: true
+  differentialPackage: true
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeader: build/installerHeader.bmp
+  installerSidebar: build/installerSidebar.bmp
+  uninstallerSidebar: build/installerSidebar.bmp
+  include: build/installer.nsh
